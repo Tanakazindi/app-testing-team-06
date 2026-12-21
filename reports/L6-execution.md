@@ -1,155 +1,134 @@
 # Execution report — iteration 1
 
-**Team:** 06 · **Build:** with-bugs · **Dates:** 19 Dec to 24 Dec 2026
-**Executed by:** Tanaka Zindi CS-84–CS-91 · Tanyaradzwa Mrewa CS-01–CS-13 · Tinayeshe Mugwagwa CS-40–CS-49 (cart) and CS-80–CS-83 · Vimbainashe Aulyn Chidhau CS-40–CS-49 (qty)
-
----
+Team: 06
+Build: with-bugs
+Dates: 19 Dec to 24 Dec 2026
+Executed by: Tanaka Zindi CS-84–CS-91 · Tanyaradzwa Mrewa CS-01–CS-13 · Tinayeshe Mugwagwa CS-40–CS-49 (cart) and CS-80–CS-83 · Vimbainashe Aulyn Chidhau CS-40–CS-49 (qty)
 
 ## 1. Results
 
-Testware finding, recorded before execution: `test-cases/3-shopping-cart-quantity.md` and
-`test-cases/3-shopping-cart.md` both use CS-40 to CS-49, so ten identifiers name two different
-cases each. We have not renumbered either file. To keep every row unambiguous, this log tags
-those cases `(qty)` or `(cart)`. Raised in the retrospective.
+Two things we found while setting this up before running anything:
 
-Second finding: Story 2 (product information, TC-2.1.1 to TC-2.4.3) has no test cases in
-`test-cases/`. Those 10 conditions cannot be executed this iteration.
+1. The files `3-shopping-cart-quantity.md` and `3-shopping-cart.md` both use the IDs CS-40 to CS-49. So ten case numbers belong to two different cases. We didn't renumber anything because we didn't want to break links from Lab 5. In this log we write them as (qty) or (cart) so you can tell which one is meant.
+2. Story 2 (product information, TC-2.1.1 to TC-2.4.3) has no test cases at all. So those 10 conditions can't be run this iteration.
 
-Third finding: `test-cases/1-registration-form.md` states "This form uses CS-01 to CS-15" but
-only CS-01 to CS-13 exist. Header corrected or noted; no case was added.
+Also, the registration file header says CS-01 to CS-15 but only CS-01 to CS-13 actually exist. We didn't add fake cases, just noting it here.
 
-Suite size: 49 cases = 13 registration + 14 cart quantity + 10 shopping cart + 4 decision
-table + 8 state transition.
+Total suite: 49 cases (13 reg + 14 qty + 10 cart + 4 decision table + 8 state).
 
 ### Registration form — `test-cases/1-registration-form.md`
 
 | Case | Condition | Result | Defect | Note |
-|------|-----------|--------|--------|------|
-| CS-01 | TC-1.1.1, TC-1.1.2 | ___ | ___ | ___ |
-| CS-02 | TC-1.1.1 | ___ | ___ | ___ |
-| CS-03 | TC-1.1.1 | ___ | ___ | ___ |
-| CS-04 | TC-1.2.1 | ___ | ___ | ___ |
-| CS-05 | TC-1.2.2 | ___ | ___ | ___ |
-| CS-06 | TC-1.2.2 | ___ | ___ | ___ |
-| CS-07 | TC-1.3.1, TC-1.3.2 | ___ | ___ | ___ |
-| CS-08 | TC-1.4.1 | ___ | ___ | ___ |
-| CS-09 | TC-1.4.2 | ___ | ___ | ___ |
-| CS-10 | TC-1.5.1, TC-1.5.2 | ___ | ___ | ___ |
-| CS-11 | TC-1.1.1 | ___ | ___ | ___ |
-| CS-12 | TC-1.1.1 | ___ | ___ | ___ |
-| CS-13 | TC-1.1.1 | ___ | ___ | ___ |
+|---|---|---|---|---|
+| CS-01 | TC-1.1.1, TC-1.1.2 | [fill] | | |
+| CS-02 | TC-1.1.1 | [fill] | | |
+| CS-03 | TC-1.1.1 | [fill] | | |
+| CS-04 | TC-1.2.1 | [fill] | | |
+| CS-05 | TC-1.2.2 | [fill] | | |
+| CS-06 | TC-1.2.2 | [fill] | | |
+| CS-07 | TC-1.3.1, TC-1.3.2 | [fill] | | |
+| CS-08 | TC-1.4.1 | [fill] | | |
+| CS-09 | TC-1.4.2 | [fill] | | |
+| CS-10 | TC-1.5.1, TC-1.5.2 | [fill] | | |
+| CS-11 | TC-1.1.1 | [fill] | | |
+| CS-12 | TC-1.1.1 | [fill] | | |
+| CS-13 | TC-1.1.1 | [fill] | | |
 
 ### Shopping cart quantity — `test-cases/3-shopping-cart-quantity.md`
 
 | Case | Condition | Result | Defect | Note |
-|------|-----------|--------|--------|------|
-| CS-40 (qty) | TC-3.1.1 | ___ | ___ | ___ |
-| CS-41 (qty) | TC-3.1.2 | ___ | ___ | ___ |
-| CS-42 (qty) | TC-3.1.3 | ___ | ___ | ___ |
-| CS-43 (qty) | TC-3.1.4 | ___ | ___ | ___ |
-| CS-44 (qty) | TC-3.2.1 | ___ | ___ | ___ |
-| CS-45 (qty) | TC-3.2.2 | ___ | ___ | ___ |
-| CS-46 (qty) | TC-3.2.3 | ___ | ___ | ___ |
-| CS-47 (qty) | TC-3.3.1 | ___ | ___ | ___ |
-| CS-48 (qty) | TC-3.3.2 | ___ | ___ | ___ |
-| CS-49 (qty) | TC-3.3.3 | ___ | ___ | ___ |
-| CS-50 | TC-3.3.4 | ___ | ___ | ___ |
-| CS-51 | TC-3.3.5 | ___ | ___ | ___ |
-| CS-52 | TC-3.3.6 | ___ | ___ | ___ |
-| CS-53 | TC-3.3.7 | ___ | ___ | ___ |
+|---|---|---|---|---|
+| CS-40 (qty) | TC-3.1.1 | [fill] | | |
+| CS-41 (qty) | TC-3.1.2 | [fill] | | |
+| CS-42 (qty) | TC-3.1.3 | [fill] | | |
+| CS-43 (qty) | TC-3.1.4 | [fill] | | |
+| CS-44 (qty) | TC-3.2.1 | [fill] | | |
+| CS-45 (qty) | TC-3.2.2 | [fill] | | |
+| CS-46 (qty) | TC-3.2.3 | [fill] | | |
+| CS-47 (qty) | TC-3.3.1 | [fill] | | |
+| CS-48 (qty) | TC-3.3.2 | [fill] | | |
+| CS-49 (qty) | TC-3.3.3 | [fill] | | |
+| CS-50 | TC-3.3.4 | [fill] | | |
+| CS-51 | TC-3.3.5 | [fill] | | |
+| CS-52 | TC-3.3.6 | [fill] | | |
+| CS-53 | TC-3.3.7 | [fill] | | |
 
 ### Shopping cart management — `test-cases/3-shopping-cart.md`
 
 | Case | Condition | Result | Defect | Note |
-|------|-----------|--------|--------|------|
-| CS-40 (cart) | TC-3.1.1, TC-3.1.2, TC-3.1.3 | ___ | ___ | ___ |
-| CS-41 (cart) | TC-3.2.1, TC-3.2.2 | ___ | ___ | ___ |
-| CS-42 (cart) | TC-3.2.3, TC-3.3.1, TC-3.3.5–3.3.7 | ___ | ___ | ___ |
-| CS-43 (cart) | TC-3.3.2, TC-3.3.5–3.3.7 | ___ | ___ | ___ |
-| CS-44 (cart) | TC-3.3.3, TC-3.3.5–3.3.7 | ___ | ___ | ___ |
-| CS-45 (cart) | TC-3.3.4, TC-3.3.5–3.3.7 | ___ | ___ | ___ |
-| CS-46 (cart) | TC-3.1.1–3.1.4 | ___ | ___ | ___ |
-| CS-47 (cart) | TC-3.4.1, TC-3.4.2, TC-3.4.3 | ___ | ___ | ___ |
-| CS-48 (cart) | TC-3.4.1, TC-3.4.3, TC-3.5.1, TC-3.5.2 | ___ | ___ | ___ |
-| CS-49 (cart) | TC-3.5.3 | ___ | ___ | ___ |
+|---|---|---|---|---|
+| CS-40 (cart) | TC-3.1.1, TC-3.1.2, TC-3.1.3 | [fill] | | |
+| CS-41 (cart) | TC-3.2.1, TC-3.2.2 | [fill] | | |
+| CS-42 (cart) | TC-3.2.3, TC-3.3.1, TC-3.3.5–3.3.7 | [fill] | | |
+| CS-43 (cart) | TC-3.3.2, TC-3.3.5–3.3.7 | [fill] | | |
+| CS-44 (cart) | TC-3.3.3, TC-3.3.5–3.3.7 | [fill] | | |
+| CS-45 (cart) | TC-3.3.4, TC-3.3.5–3.3.7 | [fill] | | |
+| CS-46 (cart) | TC-3.1.1–3.1.4 | [fill] | | |
+| CS-47 (cart) | TC-3.4.1, TC-3.4.2, TC-3.4.3 | [fill] | | |
+| CS-48 (cart) | TC-3.4.1, TC-3.4.3, TC-3.5.1, TC-3.5.2 | [fill] | | |
+| CS-49 (cart) | TC-3.5.3 | [fill] | | |
 
 ### Decision table — `test-cases/3-checkout-decision-table.md`
 
 | Case | Condition | Result | Defect | Note |
-|------|-----------|--------|--------|------|
-| CS-80 | DT rule A | ___ | ___ | ___ |
-| CS-81 | DT rule B (assumption DT-1) | ___ | ___ | ___ |
-| CS-82 | DT rule C · TC-3.5.3 · invalid I1 | ___ | ___ | ___ |
-| CS-83 | DT R2/R4 infeasibility check | ___ | ___ | ___ |
+|---|---|---|---|---|
+| CS-80 | DT rule A | [fill] | | |
+| CS-81 | DT rule B (assumption DT-1) | [fill] | | |
+| CS-82 | DT rule C · TC-3.5.3 · invalid I1 | [fill] | | |
+| CS-83 | DT R2/R4 infeasibility check | [fill] | | |
 
 ### State transitions — `test-cases/3-cart-checkout-states.md`
 
 | Case | Condition | Result | Defect | Note |
-|------|-----------|--------|--------|------|
-| CS-84 | T1, T2, T4, T5, T6, T7, T12 | ___ | ___ | ___ |
-| CS-85 | T3 | ___ | ___ | ___ |
-| CS-86 | T8, T9, T10 | ___ | ___ | ___ |
-| CS-87 | T7, T11 | ___ | ___ | ___ |
-| CS-88 | invalid I5 | ___ | ___ | ___ |
-| CS-89 | invalid I4 | ___ | ___ | ___ |
-| CS-90 | invalid I2 | ___ | ___ | ___ |
-| CS-91 | invalid I3 | ___ | ___ | ___ |
+|---|---|---|---|---|
+| CS-84 | T1, T2, T4, T5, T6, T7, T12 | [fill] | | |
+| CS-85 | T3 | [fill] | | |
+| CS-86 | T8, T9, T10 | [fill] | | |
+| CS-87 | T7, T11 | [fill] | | |
+| CS-88 | invalid I5 | [fill] | | |
+| CS-89 | invalid I4 | [fill] | | |
+| CS-90 | invalid I2 | [fill] | | |
+| CS-91 | invalid I3 | [fill] | | |
 
-Permitted results: `pass` = actual matched expected; `fail` = actual differed and a defect report
-exists (number in Defect column); `blocked` = could not be executed (say why in Note);
-`not run` = could have been executed, was not (say why in Note).
-
----
+Allowed results: pass, fail (needs defect #), blocked (say why), not run (say why).
 
 ## 2. Coverage
 
-How each figure is counted, so anyone can reproduce it from section 1:
+How we counted these so anyone can check:
 
-- **Conditions:** a TC counts if at least one case listing it has result pass or fail.
-  Denominator: all 40 conditions in `L3-test-basis.md` (10 + 10 + 20). The 10 Story 2 conditions
-  have no cases, so the maximum possible is 30 of 40.
-- **Cases executed:** count of pass + fail rows. Denominator: 49.
-- **Decision table rules:** rules A, B and C, counted when their case is pass or fail.
-  Denominator: 3 feasible rules.
-- **Valid transitions:** T1–T12, counted when a case that lists them is pass or fail. A case that
-  fails partway counts only the transitions actually reached; say which in its note.
-  Denominator: 12.
-- **Invalid transitions:** I1–I5, counted the same way. Denominator: 20 invalid transitions in
-  the table (18 invalid cells + 2 guarded cases).
+- Conditions: count a TC if any case with that TC is pass or fail. Out of 40 total (10+10+20). Story 2 has no cases so max possible is 30/40.
+- Cases executed: count of pass + fail out of 49.
+- Decision table rules: A, B, C count if their case is pass/fail, out of 3.
+- Valid transitions: T1–T12 count if the case covering them is pass/fail. If a case fails halfway, only count the transitions we actually reached and say which in the note. Out of 12.
+- Invalid transitions: I1–I5 same rule. Out of 20 in the table (18 invalid cells + 2 guarded).
 
-| Measure | Count | Of | Percentage |
+| Measure | Count | Of | % |
 |---|---|---|---|
-| Test conditions with at least one case executed | ___ | 40 | ___ % |
-| Cases executed (pass + fail) | ___ | 49 total cases | ___ % |
-| Decision table rules exercised | ___ | 3 feasible rules | ___ % |
-| Valid state transitions exercised | ___ | 12 valid transitions | ___ % |
-| Invalid state transitions exercised | ___ | 20 invalid transitions in the table | ___ % |
-
----
+| Conditions executed | [fill] | 40 | [fill]% |
+| Cases executed (pass+fail) | [fill] | 49 | [fill]% |
+| DT rules exercised | [fill] | 3 | [fill]% |
+| Valid transitions exercised | [fill] | 12 | [fill]% |
+| Invalid transitions exercised | [fill] | 20 | [fill]% |
 
 ## 3. Defects found this iteration
 
 | Issue | Title | Severity | Found by case |
 |---|---|---|---|
-| ___ | ___ | ___ | ___ |
+| | | | |
 
-Found by executing the designed cases: ___ · Found by noticing something else while in there: ___
-
----
+Found by designed cases: [fill] · Found by noticing while in there: [fill]
 
 ## 4. Against the exit criteria
 
-Copied from `plans/L4-iteration-1-plan.md`, section 5.
+From `plans/L4-iteration-1-plan.md` section 5.
 
-| Exit criterion from the plan | Met? | Evidence |
+| Criterion | Met? | Evidence |
 |---|---|---|
-| All planned test conditions (TC-1.x, TC-2.x, TC-3.x) have been executed at least once and their results logged in GitHub Issues. | not met | Story 2 (TC-2.1.1 to TC-2.4.3, 10 conditions) has no test cases, so it cannot have been executed. Conditions executed: ___ of 40 (section 2). Plan finding: the criterion says results are logged in GitHub Issues, but results are logged in this report and Issues hold only defects, so that half cannot be checked as written. |
-| No open "Critical" or "High" severity defects remain in the Product Search or Checkout flows. | partly / unmeasurable | Plan finding 1: Product Search is not in scope (section 1 of the plan) and has no cases, so that half is unmeasurable. Plan finding 2: our defect template's severities are Critical, Major, Moderate and Minor; there is no "High". Checkout, read as Critical + Major: ___ open (list issue numbers). |
-| At least 90% of all executed test cases pass. | ___ | pass ___ ÷ (pass + fail) ___ = ___ %. Blocked and not-run cases are excluded, because the plan says "executed". |
-| All defects found have been logged in GitHub Issues with clear reproduction steps and a screenshot showing the failure. | ___ | Checked each issue in section 3: ___ of ___ have steps and a screenshot. Note: the defect template does not make the screenshot field required, so this depends on discipline, not the form. |
-
----
+| All planned test conditions (TC-1.x, TC-2.x, TC-3.x) executed at least once and logged in GitHub Issues. | not met | Story 2 (TC-2.1.1–2.4.3, 10 conditions) has no test cases so it can't be executed. Conditions executed: [fill] of 40. Also the plan says results are in GitHub Issues, but we log results in this report and only defects go in Issues, so that half can't be checked as written. |
+| No open Critical or High severity defects remain in Product Search or Checkout. | partly / unmeasurable | Product Search is out of scope so that half can't be checked. Also our defect template has Critical, Major, Moderate, Minor — there is no "High". Reading Checkout as Critical + Major: [fill] open (issue #s). |
+| At least 90% of executed test cases pass. | [fill] | pass [fill] ÷ (pass + fail) [fill] = [fill]%. Blocked and not-run excluded since the plan says executed. |
+| All defects logged in GitHub Issues with clear steps and a screenshot. | [fill] | Checked issues in section 3: [fill] of [fill] have steps and a screenshot. Note: screenshot isn't a required field in the template so it's on us, not the form. |
 
 ## 5. What we would tell a release meeting
 
-(team to write after execution — Tanaka owns this, three sentences, no more)
+(team to write after execution)
