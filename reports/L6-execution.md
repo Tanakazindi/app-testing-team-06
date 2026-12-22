@@ -114,9 +114,10 @@ How we counted these so anyone can check:
 
 | Issue | Title | Severity | Found by case |
 |---|---|---|---|
+| #9 | Checkout confirmation does not create an order or clear the cart | Major (proposed; verify issue severity) | CS-84 |
 | | | | |
 
-Found by designed cases: [fill] · Found by noticing while in there: [fill]
+Found by designed cases: [1] · Found by noticing while in there: [0]
 
 ## 4. Against the exit criteria
 
