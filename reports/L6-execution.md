@@ -82,7 +82,7 @@ Total suite: 49 cases (13 reg + 14 qty + 10 cart + 4 decision table + 8 state).
 | Case | Condition | Result | Defect | Note |
 |---|---|---|---|---|
 | CS-84 | T1, T2, T4, T5, T6, T7, T12 | fail | #9 | Payment displayed as successful, but clicking Confirm produced no invoice or order confirmation. Both products remained in the cart. |
-| CS-85 | T3 | fail | [issue number] | Clicking X beside the only cart item did not remove it. The cart remained unchanged, with no error or warning message. |
+| CS-85 | T3 | fail | #10 | Clicking X beside the only cart item did not remove it. The cart remained unchanged, with no error or warning message. |
 | CS-86 | T8, T9, T10 | [fill] | | |
 | CS-87 | T7, T11 | [fill] | | |
 | CS-88 | invalid I5 | [fill] | | |
@@ -115,10 +115,11 @@ How we counted these so anyone can check:
 | Issue | Title | Severity | Found by case |
 |---|---|---|---|
 | #9 | Checkout confirmation does not create an order or clear the cart | Major (proposed; verify issue severity) | CS-84 |
+| #10 | Remove button does not remove the last item from the shopping cart | Major | CS-85 |
 
 | | | | |
 
-Found by designed cases: [1] · Found by noticing while in there: [0]
+Found by designed cases: [2] · Found by noticing while in there: [0]
 
 ## 4. Against the exit criteria
 
