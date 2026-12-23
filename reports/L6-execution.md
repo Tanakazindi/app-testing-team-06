@@ -83,12 +83,12 @@ Total suite: 49 cases (13 reg + 14 qty + 10 cart + 4 decision table + 8 state).
 |---|---|---|---|---|
 | CS-84 | T1, T2, T4, T5, T6, T7, T12 | fail | #9 | Payment displayed as successful, but clicking Confirm produced no invoice or order confirmation. Both products remained in the cart. |
 | CS-85 | T3 | fail | #10 | Clicking X beside the only cart item did not remove it. The cart remained unchanged, with no error or warning message. |
-| CS-86 | T8, T9, T10 | [fill] | | |
-| CS-87 | T7, T11 | [fill] | | |
-| CS-88 | invalid I5 | [fill] | | |
-| CS-89 | invalid I4 | [fill] | | |
-| CS-90 | invalid I2 | [fill] | | |
-| CS-91 | invalid I3 | [fill] | | |
+| CS-86 | T8, T9, T10 | pass | — | Returned to cart from sign-in, address and payment steps. Combination Pliers × 2 and the cart total remained unchanged. |
+| CS-87 | T7, T11 | fail | #9 | Checkout did not display an order confirmation or invoice number (T7 failed). Combination Pliers remained in the cart and disappeared only after signing in again. T11 could not be tested because the order-placed state was never reached. |
+| CS-88 | invalid I5 | blocked | #9 | Double-clicking Confirm left the user on the payment page. Invoice count remained 7 before and after. No order-confirmation state was reached, so duplicate-order prevention could not be tested. |
+| CS-89 | invalid I4 | blocked | — | At the payment stage, duplicating the tab required signing in again. After signing in, the cart was empty. Could not remove the last item in the second tab while preserving the original checkout state, so I4 was not tested. |v
+| CS-90 | invalid I2 | pass | — | Checkout required authentication. The unsigned-in customer could not proceed to the address or payment stages. |
+| CS-91 | invalid I3 | blocked | — | Duplicating the checkout tab required signing in again. After signing in, the cart was empty. Could not add Claw Hammer to the original cart during payment, so I3 was not tested. |
 
 Allowed results: pass, fail (needs defect #), blocked (say why), not run (say why).
 
@@ -133,5 +133,4 @@ From `plans/L4-iteration-1-plan.md` section 5.
 | All defects logged in GitHub Issues with clear steps and a screenshot. | [fill] | Checked issues in section 3: [fill] of [fill] have steps and a screenshot. Note: screenshot isn't a required field in the template so it's on us, not the form. |
 
 ## 5. What we would tell a release meeting
-
-(team to write after execution)
+Our checkout testing identified failures in order confirmation and cart item removal, while some additional checkout scenarios could not be completed. These defects and blocked scenarios mean we cannot yet demonstrate that the checkout workflow meets all planned requirements. We recommend against releasing the current build until the major checkout issues are resolved and the blocked tests are successfully rerun.
